@@ -1,0 +1,59 @@
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0f172a;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #334155;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #e50914;
+}
+
+/* Custom Card Hover Effects */
+.card-hover-effect {
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.3s ease;
+}
+
+.card-hover-effect:hover {
+    transform: translateY(-4px);
+}
+
+/* Selected Active Genre Styling */
+.genre-btn.active {
+    background-color: rgba(229, 9, 20, 0.15);
+    color: #ffffff;
+    border: 1px solid rgba(229, 9, 20, 0.4);
+}
+
+.genre-btn.active .genre-box {
+    background-color: #e50914;
+    border-color: #e50914;
+}
+
+.genre-btn.active .genre-box i {
+    display: block !important;
+}
+
+/* Toast Fade Animation */
+@keyframes toastIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.animate-toast {
+    animation: toastIn 0.3s ease forwards;
+}
